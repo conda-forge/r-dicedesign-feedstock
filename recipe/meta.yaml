@@ -3,7 +3,7 @@
 
 package:
   name: r-dicedesign
-  version: {{ version|replace("-", "_") }}
+  version: "{{ version|replace("-", "_") }}"
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 06543b207b8c1732bda575b9f60ca4ec004f896676e04200af8b222f8933c73d
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
